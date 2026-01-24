@@ -1,0 +1,8 @@
+# Next Word Prediction - Deep Learning Project
+# Install with: pip install -r requirements.txt
+
+# Core Deep Learning Framework
+tensorflow>=2.10.0
+
+# Numerical Computing
+numpy>=1.21.0
